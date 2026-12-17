@@ -1,0 +1,78 @@
+<html>
+    <head>
+        <title>GAGA OS - Login</title>
+        <style>
+body{
+    background-color: #101820;
+    color: white;
+}
+
+label{
+    font-size: 20px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin-left:250;
+    margin-bottom: 10px;
+    color:blueviolet
+}
+
+button{
+    margin-left: 272px;
+    color:brown;
+    background-color:chartreuse
+}
+
+p{
+    font-size: 15px;
+    font-family:cursive;
+    text-align: center;
+    }
+
+.login-box{
+    background-color: aqua;
+    width: 600px;
+    padding: 30px;
+    border-radius: 50px;
+    margin: 0 auto;
+    input{
+    margin-left: 200px;
+    font-size: 1rem;
+    border-radius: 5px;
+    border:#101820;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+}
+        </style>
+    </head>
+    <body>
+        <br>
+      <h1 style="text-align: center;">GAGA OS - Login</h1>
+      <p>Welcome. Please Sign in to continue</p>
+      <br><br>
+      <div class="login-box">
+      <br>
+        <form>
+            <label>Username</label><br><br>
+            <input type="text" id="username" placeholder="Enter username">
+            <br><br>
+            <label>Password</label><br><br>
+            <input type="password" id="password" placeholder="Enter Password">
+            <br><br>
+            <button type="button" id="loginBtn">Login</button>
+        </form>
+        <br>
+        </div>
+        <script>
+            document.getElementById("loginBtn").addEventListener("click", function() {
+                var username = document.getElementById("username").value;
+                var password = document.getElementById("password").value;
+
+                if (username === "admin" && password === "123456") {
+                    window.location.href = "desktop.html";
+
+                } else {
+                    alert("Invalid username or password.");
+                }
+            });
+        </script>
+    </body>
+</html>
