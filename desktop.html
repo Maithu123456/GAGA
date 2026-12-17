@@ -17,6 +17,7 @@ body{
     display: flex;
     align-items: center;
     gap: 15px;
+    margin-top:100px;
 }
 
 .taskbar p{
@@ -46,6 +47,7 @@ body{
         <br><br><br>
         <button id="settings"><img src="settings.webp" alt="Settings" width="35" height="35"></button>
         <br><br><br>
+        <button id="mail"><img src="mail.webp" alt="mail" width="35" height=""35"></button>
         
         <div class="Taskbar">
             
@@ -61,10 +63,7 @@ body{
             <p id="clock">Internet: ON</p>
         </div>
      <script>
-        const el = document.getelementById('clock');
-        const tick =() =>el.textContent= new Date().toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true });
-        tick();
-        setInterval(tick,1000);
+       
      </script>   
 
     </body>
